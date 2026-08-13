@@ -1,8 +1,6 @@
 # 🔑 Laboratorio RFID 125 kHz — Flipper Zero
 
-<p align="center">
-  <img src="assets/sef-logo.jpg" width="120" alt="SEF Logo">
-</p>
+ 
 
 <p align="center">
   <b>LABORATORIO PERSONAL DE HARDWARE HACKING — 2026</b><br>
